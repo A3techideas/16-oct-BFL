@@ -520,7 +520,7 @@ Whether you&apos;re managing bills, sending money to friends, investing, or secu
                 Be the first to experience financial freedom.
               </h2>
               <p className="text-sm sm:text-base lg:text-lg text-white mb-6 lg:mb-8 leading-relaxed text-center lg:text-right">
-                At Breakfree, we believe financial apps should work for you, not against you. We're building a platform that actually listens — because your real experiences shape how we improve, simplify, and innovate.
+                At Breakfree, we believe financial apps should work for you, not against you. We&apos;re building a platform that actually listens — because your real experiences shape how we improve, simplify, and innovate.
               </p>
               <div className="space-y-6">
                 {/* Three horizontal input boxes */}
