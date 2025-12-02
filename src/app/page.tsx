@@ -70,7 +70,7 @@ export default function Home() {
               Breakfree is coming soon
             </h1>
             <p className="text-sm sm:text-lg lg:text-xl text-white mb-3 sm:mb-6 lg:mb-6 leading-relaxed">
-              The smarter way to Pay, Save & Borrow all in one secure app.
+              The smarter ways to Pay, Save & Borrow all in one secure app.
             </p>
 
             {/* Feature Tiles */}
