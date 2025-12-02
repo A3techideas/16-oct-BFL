@@ -70,7 +70,7 @@ export default function Home() {
               Breakfree is coming soon
             </h1>
             <p className="text-sm sm:text-lg lg:text-xl text-white mb-3 sm:mb-6 lg:mb-6 leading-relaxed">
-              The smarter ways to Pay, Save & Borrow all in one secure app.
+              The smarter way to Pay, Save & Borrow all in one secure app.
             </p>
 
             {/* Feature Tiles */}
@@ -143,7 +143,7 @@ export default function Home() {
           {/* Desktop - Original layout */}
           <div className="hidden lg:flex flex-[2] justify-center">
             <div className="relative w-[800px] h-[600px]">
-                <div className="absolute bg-[#fff] rounded-full w-[250px] h-[250px] left-[5%] top-[60%] blur-sm" style={{boxShadow: '0 0 0px rgba(217, 217, 217, 0.3), 0 0 120px rgba(217, 217, 217, 0.2), 0 0 180px rgba(217, 217, 217, 0.1)'}}></div>
+               
               <Image
                 src="/home.svg"
                 alt="Breakfree App Screenshot"
@@ -511,7 +511,7 @@ Whether you&apos;re managing bills, sending money to friends, investing, or secu
                 alt="Laptop with Phone"
                 width={550}
                 height={760}
-                className="w-[900px] mr-10 h-auto relative z-10 object-bottom"
+                className="w-[600px] mr-10 h-auto relative z-10 object-bottom"
               />
             </div>
           </div>
